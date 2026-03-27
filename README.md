@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @AlexandreP74
-- 👀 I’m interested in LLM and Generative AI
-- 🌱 I’m currently learning how to build an LLM from Scratch
+- 👀 I’m playing with Generative AI and interested in Blockchain, discovering a full new world.
+- 🌱 I’m currently learning agents
 - 😄 Pronouns: he/his
 
 <!---
